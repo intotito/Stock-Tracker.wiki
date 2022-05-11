@@ -12,7 +12,12 @@ This wiki page describes the assessment rubrics for this project and explains ho
 
 ### Data Binding
 #### Property Binding
-Property binding was used on the [select-stock.page.html](../../blob/main/src/app/select-stock/select-stock.page.html#L26) to initialize the default
+- Property binding was used on the [select-stock.page.html](../../blob/main/src/app/select-stock/select-stock.page.html#L26) to initialize the default
 value on the `<ion-select>` element.
-To set the source of the image displayed on the Home Page, property binding was also used on the [home.page.html](../../blob/main/src/app/home/home.page.html#L23).
-
+- To set the source of the image displayed on the Home Page, property binding was also used on the [home.page.html](../../blob/main/src/app/home/home.page.html#L23).
+- Hiding the search result table before a search is performed and showing of the results after a search is accomplished using data binding to set the [`hidden`](../../blob/main/src/app/search-symbol/search-symbol.page.html#L24) property of the `<ion-item>` container. The [`found`](../../blob/main/src/app/search-symbol/search-symbol.page.ts#L15) variable will be set to true when the search is completed thus showing the results.  
+#### Event Binding
+The application makes extensive use of Event Binding for handling click event on buttons and links. Some of the event binding implementations are listed below. 
+##### Home Page
+  * Directing stock Select Stock Page
+  * Directing to Search Symbol Page
