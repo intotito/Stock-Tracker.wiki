@@ -34,3 +34,10 @@ Tow way binding was used on three occasions on the Select Stock Page to get data
 * [Range of values to be fetched is bound to the variable `number`](../../blob/main/src/app/select-stock/select-stock.page.html#L32)
 ##### Search Symbol Page
 Two way binding was used to bound the variable `symbol` to the search string provided by the user as [follows](../../blob/main/src/app/search-symbol/search-symbol.page.html#L20) 
+### Navigation
+The application has four different pages with Home as the root node, Select Stock Page and Search Symbol Page as siblings while the Quote Viewer Page is a leaf node. 
+### Ionic Native/Cordova Plugins
+* The Ionic Native Clipboard plugin was used to [copy Searched values](../../blob/main/src/app/search-symbol/search-symbol.page.ts#L34-L41) to the clipboard for subsequent pasting on the Select Stock page to fetch data for the symbol. In line with Ionic standards, the plugins where downloaded through the CLI and imported on the `app.module.ts` file and subsequently injected into the business code through the constructor. 
+* The Ionic Native Storage Plugin was also used to save the last stock fetched from previous session. 
+### Application Structuring
+The application structure was done in line with all Ionic/Angular standards, all the business codes are located on a separate file from the templates per Component/Page. Services are used to fetch data from external URL and are done asynchronously using the `rxjs` Observable object. 
