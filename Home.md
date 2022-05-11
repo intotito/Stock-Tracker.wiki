@@ -12,5 +12,7 @@ This wiki page describes the assessment rubrics for this project and explains ho
 
 ### Data Binding
 #### Property Binding
-Property binding was used extensively on the [select-stock.page.html](src\app\select-stock\select-stock.page.html)
+Property binding was used on the [select-stock.page.html](../../blob/main/src/app/select-stock/select-stock.page.html#L26) to initialize the default
+value on the `<ion-select>` element.
+To set the source of the image displayed on the Home Page, property binding was also used on the [home.page.html](../../blob/main/src/app/home/home.page.html#L23).
 
