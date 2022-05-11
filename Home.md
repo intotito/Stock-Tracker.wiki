@@ -10,7 +10,7 @@ This wiki page describes the assessment rubrics for this project and explains ho
 - The Application must be structed in a standard organized and consistent fashion
 - The Application must be created using the student ID Number (i.e the G00######)
 
-### Data Binding
+### Binding
 #### Property Binding
 - Property binding was used on the [select-stock.page.html](../../blob/main/src/app/select-stock/select-stock.page.html#L26) to initialize the default
 value on the `<ion-select>` element.
@@ -19,5 +19,15 @@ value on the `<ion-select>` element.
 #### Event Binding
 The application makes extensive use of Event Binding for handling click event on buttons and links. Some of the event binding implementations are listed below. 
 ##### Home Page
-  * Directing stock Select Stock Page
-  * Directing to Search Symbol Page
+  * [Directing stock Select Stock Page](../../blob/main/src/app/home/home.page.html#L30)
+  * [Directing to Search Symbol Page](../../blob/main/src/app/home/home.page.html#L37)
+##### Select Stock Page
+  * [Fetching stock data from an external url](../../blob/main/src/app/select-stock/select-stock.page.html#L35)
+##### Search Symbol Page
+  * [Redirecting to the Select Stock Page](../../blob/main/src/app/search-symbol/search-symbol.page.html#L49)
+  * [Copying the Stock Symbol to the clipboard](../../blob/main/src/app/search-symbol/search-symbol.page.html#L58)
+#### Two-way Binding
+Tow way binding was used on three occasions on the Select Stock Page to get data from the user at the same time bind the data to the relevant variables on the business logic of the application. There usages are described below. 
+* [Input field for stock symbol is bound the `symbol` variable](../../blob/main/src/app/select-stock/select-stock.page.html#L22)
+* [Interval to be fetched is bound to the array variable `values`](../../blob/main/src/app/select-stock/select-stock.page.html#L26)
+* [Range of values to be fetched is bound to the variable `number`](../../blob/main/src/app/select-stock/select-stock.page.html#L32)
