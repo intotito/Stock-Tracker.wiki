@@ -27,7 +27,10 @@ The application makes extensive use of Event Binding for handling click event on
   * [Redirecting to the Select Stock Page](../../blob/main/src/app/search-symbol/search-symbol.page.html#L49)
   * [Copying the Stock Symbol to the clipboard](../../blob/main/src/app/search-symbol/search-symbol.page.html#L58)
 #### Two-way Binding
+##### Select Stock Page
 Tow way binding was used on three occasions on the Select Stock Page to get data from the user at the same time bind the data to the relevant variables on the business logic of the application. There usages are described below. 
-* [Input field for stock symbol is bound the `symbol` variable](../../blob/main/src/app/select-stock/select-stock.page.html#L22)
+* [Input field for stock symbol is bound to the `symbol` variable](../../blob/main/src/app/select-stock/select-stock.page.html#L22)
 * [Interval to be fetched is bound to the array variable `values`](../../blob/main/src/app/select-stock/select-stock.page.html#L26)
 * [Range of values to be fetched is bound to the variable `number`](../../blob/main/src/app/select-stock/select-stock.page.html#L32)
+##### Search Symbol Page
+Two way binding was used to bound the variable `symbol` to the search string provided by the user as [follows](../../blob/main/src/app/search-symbol/search-symbol.page.html#L20) 
