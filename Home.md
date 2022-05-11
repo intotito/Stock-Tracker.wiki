@@ -42,4 +42,15 @@ The application has four different pages with Home as the root node, Select Stoc
 ### Data Persistence 
 Data persistence functionality is based on saving the last stock fetched and having them appear on the input the next time the user attempts to select a stock to view. Also Quote Viewer Page offers the user the opportunity to save the generated chart as a png image. 
 ### Application Structuring
-The application structure was done in line with all Ionic/Angular standards, all the business codes are located on a separate file from the templates per Component/Page. Services are used to fetch data from external URL and are done asynchronously using the `rxjs` Observable object. 
+The application structure was done in line with all Ionic/Angular standards, all the business codes are located on a separate file from the templates per Component/Page. Services are used to fetch data from external URL and are done asynchronously using the `rxjs` Observable object.
+
+### Application screenshots
+#### Home Page
+![image](https://user-images.githubusercontent.com/85821666/167906500-dce01e87-a711-4928-bd78-56b14bad565c.png)
+#### Select Stock Page
+![image](https://user-images.githubusercontent.com/85821666/167906670-3575a0fd-fc5e-4fbf-8479-6b2f20ca898e.png)
+#### Symbol Search Page
+![image](https://user-images.githubusercontent.com/85821666/167906846-8cedf2fd-3207-4879-9016-81d3afbcf029.png)
+#### Quote Viewer Page
+![image](https://user-images.githubusercontent.com/85821666/167906969-36e181f0-54f7-4b66-9162-f4a3639b671f.png)
+
