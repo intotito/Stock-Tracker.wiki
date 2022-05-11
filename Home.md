@@ -39,5 +39,7 @@ The application has four different pages with Home as the root node, Select Stoc
 ### Ionic Native/Cordova Plugins
 * The Ionic Native Clipboard plugin was used to [copy Searched values](../../blob/main/src/app/search-symbol/search-symbol.page.ts#L34-L41) to the clipboard for subsequent pasting on the Select Stock page to fetch data for the symbol. In line with Ionic standards, the plugins where downloaded through the CLI and imported on the `app.module.ts` file and subsequently injected into the business code through the constructor. 
 * The Ionic Native Storage Plugin was also used to save the last stock fetched from previous session. 
+### Data Persistence 
+Data persistence functionality is based on saving the last stock fetched and having them appear on the input the next time the user attempts to select a stock to view. Also Quote Viewer Page offers the user the opportunity to save the generated chart as a png image. 
 ### Application Structuring
 The application structure was done in line with all Ionic/Angular standards, all the business codes are located on a separate file from the templates per Component/Page. Services are used to fetch data from external URL and are done asynchronously using the `rxjs` Observable object. 
